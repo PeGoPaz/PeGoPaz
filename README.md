@@ -52,12 +52,33 @@ A template for a direct-booking holiday-rental site, built from data files by a
 zero-dependency Python build. Full details in the
 [project README](https://github.com/PeGoPaz/property-template).
 
+### [Aegis Scanner](https://github.com/PeGoPaz/aegis-scanner)
+
+[![Build](https://github.com/PeGoPaz/aegis-scanner/actions/workflows/android.yml/badge.svg)](https://github.com/PeGoPaz/aegis-scanner/actions/workflows/android.yml)
+
+`Kotlin` `Jetpack Compose` `Room` `MapLibre` `Bluetooth LE` `Robolectric`
+
+Android app that maps the Wi-Fi networks and Bluetooth devices along your route
+and warns about trackers that keep following you. Full details in the
+[project README](https://github.com/PeGoPaz/aegis-scanner).
+
+### [crossfade](https://github.com/PeGoPaz/crossfade)
+
+[![CI](https://github.com/PeGoPaz/crossfade/actions/workflows/ci.yml/badge.svg)](https://github.com/PeGoPaz/crossfade/actions/workflows/ci.yml)
+
+`TypeScript` `Node.js` `node:test` `Biome`
+
+Moves a Yandex Music library to YouTube Music from the command line: liked
+tracks, playlists and albums. Full details in the
+[project README](https://github.com/PeGoPaz/crossfade).
+
 ## Toolbox
 
 <pre>
-  Languages ...... Python, JavaScript, C++, Java, Bash, SQL
+  Languages ...... Python, JavaScript, TypeScript, Kotlin, C++, Java, Bash, SQL
   Backend ........ Node.js, Express, REST APIs, session auth, Mongoose
   Frontend ....... React, Vite, React Router, Context API, axios
+  Mobile ......... Android, Jetpack Compose, Room, MapLibre
   Databases ...... MongoDB, PostgreSQL, MySQL
   ML / GPU ....... PyTorch, Transformers, PEFT/LoRA, QLoRA, mixed precision, NVML
   Testing ........ pytest, Hypothesis, node:test, MongoDB integration tests, ASan/UBSan/TSan
